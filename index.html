@@ -34,28 +34,26 @@
     color: #e7edf6;
   }
 
-  input, select, textarea {
+    input, select, textarea {
     background: #111b29;
     color: #f8fafc;
     border: 1px solid #46566d;
     border-radius: 14px;
-    padding: 0.9rem 1.25rem;
+    padding: 0.9rem 1.25rem !important;
     min-height: 46px;
     width: 100%;
     font-size: 14px;
     line-height: 1.5;
   }
 
-  /* Textarea butuh ruang lebih lega */
   textarea {
-    padding: 1rem 1.25rem;
+    padding: 1rem 1.25rem !important;
     resize: vertical;
   }
 
-  /* Checkbox/radio jangan ikut kena padding besar */
   input[type="checkbox"],
   input[type="radio"] {
-    padding: 0;
+    padding: 0 !important;
     width: auto;
     min-height: 0;
   }
